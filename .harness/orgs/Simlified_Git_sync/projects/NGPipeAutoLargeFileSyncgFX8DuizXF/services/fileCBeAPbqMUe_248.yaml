@@ -1,0 +1,8 @@
+service:
+  name: serviceVCTaFLcAq1
+  identifier: serviceVCTaFLcAq1
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

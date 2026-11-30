@@ -1,0 +1,8 @@
+service:
+  name: servicex7bwammy5A
+  identifier: servicex7bwammy5A
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

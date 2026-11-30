@@ -1,0 +1,8 @@
+service:
+  name: serviceWBd6mkODxo
+  identifier: serviceWBd6mkODxo
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

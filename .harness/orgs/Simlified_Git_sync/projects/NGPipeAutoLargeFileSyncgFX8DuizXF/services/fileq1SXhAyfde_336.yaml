@@ -1,0 +1,8 @@
+service:
+  name: servicej1LooQhmRW
+  identifier: servicej1LooQhmRW
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

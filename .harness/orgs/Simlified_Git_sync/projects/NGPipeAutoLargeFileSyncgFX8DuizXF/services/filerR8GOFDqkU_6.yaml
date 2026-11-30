@@ -1,0 +1,8 @@
+service:
+  name: serviceGCb6OtnrCX
+  identifier: serviceGCb6OtnrCX
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

@@ -1,0 +1,8 @@
+service:
+  name: serviceVPSjv0hQQG
+  identifier: serviceVPSjv0hQQG
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

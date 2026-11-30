@@ -1,0 +1,8 @@
+service:
+  name: servicefsn4pktVDY
+  identifier: servicefsn4pktVDY
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

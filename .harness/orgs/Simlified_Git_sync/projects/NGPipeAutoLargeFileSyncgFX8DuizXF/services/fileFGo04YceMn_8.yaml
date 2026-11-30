@@ -1,0 +1,8 @@
+service:
+  name: serviceCrz1vW80Ms
+  identifier: serviceCrz1vW80Ms
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

@@ -1,0 +1,8 @@
+service:
+  name: serviceE88NI51zAQ
+  identifier: serviceE88NI51zAQ
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

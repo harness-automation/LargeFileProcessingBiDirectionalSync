@@ -1,0 +1,8 @@
+service:
+  name: serviceVvI2FSTeCO
+  identifier: serviceVvI2FSTeCO
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

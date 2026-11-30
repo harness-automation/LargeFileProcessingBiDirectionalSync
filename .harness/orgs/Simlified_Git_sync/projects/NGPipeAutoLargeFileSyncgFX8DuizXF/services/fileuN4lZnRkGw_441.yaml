@@ -1,0 +1,8 @@
+service:
+  name: servicewa3SEM92ib
+  identifier: servicewa3SEM92ib
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

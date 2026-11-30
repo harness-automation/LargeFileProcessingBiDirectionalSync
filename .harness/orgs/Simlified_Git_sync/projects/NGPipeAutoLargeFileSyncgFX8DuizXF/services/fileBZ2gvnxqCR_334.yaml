@@ -1,0 +1,8 @@
+service:
+  name: serviceGAL5gMQ7mS
+  identifier: serviceGAL5gMQ7mS
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

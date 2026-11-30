@@ -1,0 +1,8 @@
+service:
+  name: servicejwGaLv8LAN
+  identifier: servicejwGaLv8LAN
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

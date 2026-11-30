@@ -1,0 +1,8 @@
+service:
+  name: serviceguyVIi3OEV
+  identifier: serviceguyVIi3OEV
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

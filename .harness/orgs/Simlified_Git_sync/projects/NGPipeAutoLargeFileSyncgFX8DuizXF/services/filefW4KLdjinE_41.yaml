@@ -1,0 +1,8 @@
+service:
+  name: serviceP44BYJ2EFG
+  identifier: serviceP44BYJ2EFG
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

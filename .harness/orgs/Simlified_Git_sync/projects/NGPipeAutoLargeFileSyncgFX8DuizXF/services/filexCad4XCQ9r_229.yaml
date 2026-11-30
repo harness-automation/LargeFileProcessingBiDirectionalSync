@@ -1,0 +1,8 @@
+service:
+  name: servicetEAHF271xB
+  identifier: servicetEAHF271xB
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

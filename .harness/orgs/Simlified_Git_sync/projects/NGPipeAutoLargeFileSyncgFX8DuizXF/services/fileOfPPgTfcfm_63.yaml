@@ -1,0 +1,8 @@
+service:
+  name: serviceRWW58BI4yi
+  identifier: serviceRWW58BI4yi
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

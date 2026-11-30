@@ -1,0 +1,8 @@
+service:
+  name: servicem4t1Ngs8fx
+  identifier: servicem4t1Ngs8fx
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

@@ -1,0 +1,8 @@
+service:
+  name: serviceALLWi2zqM4
+  identifier: serviceALLWi2zqM4
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

@@ -1,0 +1,8 @@
+service:
+  name: serviceuc62XOIK06
+  identifier: serviceuc62XOIK06
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

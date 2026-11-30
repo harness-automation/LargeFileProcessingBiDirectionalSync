@@ -1,0 +1,8 @@
+service:
+  name: servicedCk4icGAOL
+  identifier: servicedCk4icGAOL
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

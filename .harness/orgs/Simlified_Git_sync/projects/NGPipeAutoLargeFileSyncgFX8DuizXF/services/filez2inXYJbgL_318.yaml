@@ -1,0 +1,8 @@
+service:
+  name: serviceK30IT3r7yW
+  identifier: serviceK30IT3r7yW
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

@@ -1,0 +1,8 @@
+service:
+  name: servicelFF8GlxUXC
+  identifier: servicelFF8GlxUXC
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

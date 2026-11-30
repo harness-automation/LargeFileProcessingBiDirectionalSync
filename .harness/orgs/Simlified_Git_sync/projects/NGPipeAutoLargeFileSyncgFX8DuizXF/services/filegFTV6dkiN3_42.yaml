@@ -1,0 +1,8 @@
+service:
+  name: serviceMDMXF1BZrl
+  identifier: serviceMDMXF1BZrl
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

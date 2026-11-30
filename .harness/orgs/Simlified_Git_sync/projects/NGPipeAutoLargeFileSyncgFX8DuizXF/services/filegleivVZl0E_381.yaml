@@ -1,0 +1,8 @@
+service:
+  name: servicewsEJk96mAM
+  identifier: servicewsEJk96mAM
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

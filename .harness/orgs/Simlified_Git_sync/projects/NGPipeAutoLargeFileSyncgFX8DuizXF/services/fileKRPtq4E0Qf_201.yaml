@@ -1,0 +1,8 @@
+service:
+  name: serviceerdFA2HHB4
+  identifier: serviceerdFA2HHB4
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

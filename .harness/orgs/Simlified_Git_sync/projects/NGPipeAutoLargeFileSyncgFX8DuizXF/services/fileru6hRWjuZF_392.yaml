@@ -1,0 +1,8 @@
+service:
+  name: servicecFWmiD5EQ8
+  identifier: servicecFWmiD5EQ8
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

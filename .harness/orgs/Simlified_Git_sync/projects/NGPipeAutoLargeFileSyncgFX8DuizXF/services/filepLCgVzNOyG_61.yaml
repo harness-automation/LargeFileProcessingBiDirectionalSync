@@ -1,0 +1,8 @@
+service:
+  name: serviceBp9brTypWK
+  identifier: serviceBp9brTypWK
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

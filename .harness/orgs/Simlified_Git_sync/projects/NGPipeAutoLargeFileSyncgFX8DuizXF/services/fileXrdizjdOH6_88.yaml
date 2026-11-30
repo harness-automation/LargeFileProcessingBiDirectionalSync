@@ -1,0 +1,8 @@
+service:
+  name: serviceZ69wbCBWV5
+  identifier: serviceZ69wbCBWV5
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

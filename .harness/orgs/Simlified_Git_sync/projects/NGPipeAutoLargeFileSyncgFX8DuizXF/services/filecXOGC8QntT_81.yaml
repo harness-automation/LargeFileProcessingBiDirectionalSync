@@ -1,0 +1,8 @@
+service:
+  name: service4JFYD49Mpu
+  identifier: service4JFYD49Mpu
+  projectIdentifier: NGPipeAutoLargeFileSyncgFX8DuizXF
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes
