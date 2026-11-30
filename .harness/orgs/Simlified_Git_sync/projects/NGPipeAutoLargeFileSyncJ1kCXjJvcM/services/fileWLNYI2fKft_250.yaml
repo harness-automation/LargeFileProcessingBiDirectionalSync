@@ -1,0 +1,8 @@
+service:
+  name: servicevx3EFGLN1o
+  identifier: servicevx3EFGLN1o
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

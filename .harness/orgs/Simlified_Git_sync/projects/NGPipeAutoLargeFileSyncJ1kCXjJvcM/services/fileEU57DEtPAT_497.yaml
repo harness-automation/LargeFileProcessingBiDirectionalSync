@@ -1,0 +1,8 @@
+service:
+  name: serviceBLHzCIDNP7
+  identifier: serviceBLHzCIDNP7
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

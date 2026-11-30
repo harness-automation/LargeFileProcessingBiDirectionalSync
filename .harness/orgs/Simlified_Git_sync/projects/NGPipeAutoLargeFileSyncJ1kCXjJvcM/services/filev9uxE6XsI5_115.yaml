@@ -1,0 +1,8 @@
+service:
+  name: serviceNxHaqa2KT8
+  identifier: serviceNxHaqa2KT8
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

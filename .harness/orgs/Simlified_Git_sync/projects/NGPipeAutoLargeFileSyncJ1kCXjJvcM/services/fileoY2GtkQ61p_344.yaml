@@ -1,0 +1,8 @@
+service:
+  name: servicePatc56ao7f
+  identifier: servicePatc56ao7f
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

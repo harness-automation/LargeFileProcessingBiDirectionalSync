@@ -1,0 +1,8 @@
+service:
+  name: serviceORAw1mXx5T
+  identifier: serviceORAw1mXx5T
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

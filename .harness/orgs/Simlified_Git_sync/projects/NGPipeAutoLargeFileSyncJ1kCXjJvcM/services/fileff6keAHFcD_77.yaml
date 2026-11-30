@@ -1,0 +1,8 @@
+service:
+  name: serviceTVz56WzvLT
+  identifier: serviceTVz56WzvLT
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

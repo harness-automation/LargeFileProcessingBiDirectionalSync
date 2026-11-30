@@ -1,0 +1,8 @@
+service:
+  name: serviceFTR1mxcKUH
+  identifier: serviceFTR1mxcKUH
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

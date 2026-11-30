@@ -1,0 +1,8 @@
+service:
+  name: servicestt8ZBetBo
+  identifier: servicestt8ZBetBo
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

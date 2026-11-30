@@ -1,0 +1,8 @@
+service:
+  name: serviceMp0gnTORrr
+  identifier: serviceMp0gnTORrr
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

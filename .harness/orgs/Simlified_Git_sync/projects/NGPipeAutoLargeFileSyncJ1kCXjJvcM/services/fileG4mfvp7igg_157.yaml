@@ -1,0 +1,8 @@
+service:
+  name: serviceLEB636kzwz
+  identifier: serviceLEB636kzwz
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

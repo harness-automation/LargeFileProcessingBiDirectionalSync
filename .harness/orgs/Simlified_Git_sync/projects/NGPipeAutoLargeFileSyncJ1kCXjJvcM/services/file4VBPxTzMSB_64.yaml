@@ -1,0 +1,8 @@
+service:
+  name: serviceIUx017RpWU
+  identifier: serviceIUx017RpWU
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

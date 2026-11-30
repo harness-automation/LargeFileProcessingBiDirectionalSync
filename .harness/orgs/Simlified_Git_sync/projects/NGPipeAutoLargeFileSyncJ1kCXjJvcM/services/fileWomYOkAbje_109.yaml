@@ -1,0 +1,8 @@
+service:
+  name: servicepAOKRB2j3c
+  identifier: servicepAOKRB2j3c
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

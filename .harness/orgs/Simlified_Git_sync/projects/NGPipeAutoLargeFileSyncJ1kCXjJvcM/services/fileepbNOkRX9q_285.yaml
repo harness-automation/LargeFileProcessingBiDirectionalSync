@@ -1,0 +1,8 @@
+service:
+  name: serviceUDh25sW32Z
+  identifier: serviceUDh25sW32Z
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

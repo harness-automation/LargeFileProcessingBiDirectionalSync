@@ -1,0 +1,8 @@
+service:
+  name: servicem517FovrMu
+  identifier: servicem517FovrMu
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

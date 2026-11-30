@@ -1,0 +1,8 @@
+service:
+  name: serviceLw5UFHDCOa
+  identifier: serviceLw5UFHDCOa
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

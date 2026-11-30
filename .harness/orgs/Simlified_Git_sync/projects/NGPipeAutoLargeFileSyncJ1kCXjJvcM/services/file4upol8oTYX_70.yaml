@@ -1,0 +1,8 @@
+service:
+  name: servicerp8Rad4P5t
+  identifier: servicerp8Rad4P5t
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

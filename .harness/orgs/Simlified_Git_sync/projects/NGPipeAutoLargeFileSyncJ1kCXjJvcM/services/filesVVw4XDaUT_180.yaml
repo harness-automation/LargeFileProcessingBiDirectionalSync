@@ -1,0 +1,8 @@
+service:
+  name: serviceXftpd64qGV
+  identifier: serviceXftpd64qGV
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

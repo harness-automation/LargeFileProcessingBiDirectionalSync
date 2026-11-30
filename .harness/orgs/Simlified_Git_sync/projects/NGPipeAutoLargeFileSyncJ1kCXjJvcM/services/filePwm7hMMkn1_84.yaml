@@ -1,0 +1,8 @@
+service:
+  name: servicexF11PAmARb
+  identifier: servicexF11PAmARb
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

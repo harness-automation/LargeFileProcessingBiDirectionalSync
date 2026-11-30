@@ -1,0 +1,8 @@
+service:
+  name: servicetGBUId29KU
+  identifier: servicetGBUId29KU
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

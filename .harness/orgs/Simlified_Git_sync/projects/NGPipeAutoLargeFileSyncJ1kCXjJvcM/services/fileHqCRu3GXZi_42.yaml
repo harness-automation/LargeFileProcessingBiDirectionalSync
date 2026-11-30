@@ -1,0 +1,8 @@
+service:
+  name: serviceLevS01icn2
+  identifier: serviceLevS01icn2
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

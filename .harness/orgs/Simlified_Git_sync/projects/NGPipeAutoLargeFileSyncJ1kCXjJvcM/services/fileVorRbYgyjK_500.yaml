@@ -1,0 +1,8 @@
+service:
+  name: serviceX71poLKfRQ
+  identifier: serviceX71poLKfRQ
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

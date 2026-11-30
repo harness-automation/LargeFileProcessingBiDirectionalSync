@@ -1,0 +1,8 @@
+service:
+  name: serviceTvKPYI4rOM
+  identifier: serviceTvKPYI4rOM
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

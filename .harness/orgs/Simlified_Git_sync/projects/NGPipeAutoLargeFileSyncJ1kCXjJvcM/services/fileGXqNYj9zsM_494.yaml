@@ -1,0 +1,8 @@
+service:
+  name: servicekp14qWSGtC
+  identifier: servicekp14qWSGtC
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

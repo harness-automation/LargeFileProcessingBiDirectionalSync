@@ -1,0 +1,8 @@
+service:
+  name: service96URfLtp1W
+  identifier: service96URfLtp1W
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

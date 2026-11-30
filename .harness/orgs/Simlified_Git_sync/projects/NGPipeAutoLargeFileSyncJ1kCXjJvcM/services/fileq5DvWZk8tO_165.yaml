@@ -1,0 +1,8 @@
+service:
+  name: serviceowbSPcbaM6
+  identifier: serviceowbSPcbaM6
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

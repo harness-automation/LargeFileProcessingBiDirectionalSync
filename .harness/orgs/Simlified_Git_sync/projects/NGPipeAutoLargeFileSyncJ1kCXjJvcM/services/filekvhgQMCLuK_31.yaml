@@ -1,0 +1,8 @@
+service:
+  name: servicel71o6RmWOk
+  identifier: servicel71o6RmWOk
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

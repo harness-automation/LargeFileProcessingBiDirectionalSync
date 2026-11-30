@@ -1,0 +1,8 @@
+service:
+  name: servicekcoTTrMn8t
+  identifier: servicekcoTTrMn8t
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

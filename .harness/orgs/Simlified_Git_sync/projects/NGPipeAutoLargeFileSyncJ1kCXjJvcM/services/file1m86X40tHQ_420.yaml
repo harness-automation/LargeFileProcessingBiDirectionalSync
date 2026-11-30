@@ -1,0 +1,8 @@
+service:
+  name: serviceZd2r48JRaO
+  identifier: serviceZd2r48JRaO
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

@@ -1,0 +1,8 @@
+service:
+  name: serviceZWF7YnAbsx
+  identifier: serviceZWF7YnAbsx
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

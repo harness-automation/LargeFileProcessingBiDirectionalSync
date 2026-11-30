@@ -1,0 +1,8 @@
+service:
+  name: serviceRxtiO2A7pS
+  identifier: serviceRxtiO2A7pS
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

@@ -1,0 +1,8 @@
+service:
+  name: service46BGClMtFl
+  identifier: service46BGClMtFl
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

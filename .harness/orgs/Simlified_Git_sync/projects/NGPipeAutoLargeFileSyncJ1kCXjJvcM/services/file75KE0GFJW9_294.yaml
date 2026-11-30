@@ -1,0 +1,8 @@
+service:
+  name: serviceDBMZoH91MJ
+  identifier: serviceDBMZoH91MJ
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

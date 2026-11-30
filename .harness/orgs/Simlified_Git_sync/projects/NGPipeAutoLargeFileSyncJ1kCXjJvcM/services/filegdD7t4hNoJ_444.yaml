@@ -1,0 +1,8 @@
+service:
+  name: servicexLRns7BZA3
+  identifier: servicexLRns7BZA3
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

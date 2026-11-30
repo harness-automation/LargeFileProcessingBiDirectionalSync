@@ -1,0 +1,8 @@
+service:
+  name: serviceWPVm3kWw4c
+  identifier: serviceWPVm3kWw4c
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

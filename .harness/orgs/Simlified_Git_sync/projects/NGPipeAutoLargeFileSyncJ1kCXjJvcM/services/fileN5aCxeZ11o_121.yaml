@@ -1,0 +1,8 @@
+service:
+  name: serviceNil2jLtgmb
+  identifier: serviceNil2jLtgmb
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

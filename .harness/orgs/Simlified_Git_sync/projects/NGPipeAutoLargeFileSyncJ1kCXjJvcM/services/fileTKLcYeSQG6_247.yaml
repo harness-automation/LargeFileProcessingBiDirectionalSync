@@ -1,0 +1,8 @@
+service:
+  name: serviceZWNKLyd43T
+  identifier: serviceZWNKLyd43T
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

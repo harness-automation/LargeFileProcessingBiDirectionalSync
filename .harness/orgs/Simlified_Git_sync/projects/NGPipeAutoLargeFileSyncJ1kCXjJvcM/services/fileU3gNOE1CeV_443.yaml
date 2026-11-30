@@ -1,0 +1,8 @@
+service:
+  name: serviceWYDI7TGTmB
+  identifier: serviceWYDI7TGTmB
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

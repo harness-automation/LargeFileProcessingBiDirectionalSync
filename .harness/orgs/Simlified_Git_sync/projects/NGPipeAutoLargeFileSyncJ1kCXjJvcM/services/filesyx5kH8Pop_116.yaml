@@ -1,0 +1,8 @@
+service:
+  name: servicew2AsuEtwdC
+  identifier: servicew2AsuEtwdC
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

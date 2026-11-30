@@ -1,0 +1,8 @@
+service:
+  name: serviceRlXc32FOga
+  identifier: serviceRlXc32FOga
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

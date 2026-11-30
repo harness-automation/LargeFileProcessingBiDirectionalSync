@@ -1,0 +1,8 @@
+service:
+  name: serviceL980i7oTxt
+  identifier: serviceL980i7oTxt
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

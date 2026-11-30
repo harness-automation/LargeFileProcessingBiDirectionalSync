@@ -1,0 +1,8 @@
+service:
+  name: serviceskdEJ7atIp
+  identifier: serviceskdEJ7atIp
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

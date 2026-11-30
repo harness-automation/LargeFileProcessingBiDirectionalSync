@@ -1,0 +1,8 @@
+service:
+  name: serviceUVDO4sEnDO
+  identifier: serviceUVDO4sEnDO
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

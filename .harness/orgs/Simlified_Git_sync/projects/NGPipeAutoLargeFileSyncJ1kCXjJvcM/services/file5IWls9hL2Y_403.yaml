@@ -1,0 +1,8 @@
+service:
+  name: servicekR4DOVeBVQ
+  identifier: servicekR4DOVeBVQ
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

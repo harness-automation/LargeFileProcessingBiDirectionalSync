@@ -1,0 +1,8 @@
+service:
+  name: serviceE3sMPaXJel
+  identifier: serviceE3sMPaXJel
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

@@ -1,0 +1,8 @@
+service:
+  name: serviceGP3waARZ4B
+  identifier: serviceGP3waARZ4B
+  projectIdentifier: NGPipeAutoLargeFileSyncJ1kCXjJvcM
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes
