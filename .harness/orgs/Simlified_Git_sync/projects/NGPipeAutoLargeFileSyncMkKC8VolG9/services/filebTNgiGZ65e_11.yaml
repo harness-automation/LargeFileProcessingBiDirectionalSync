@@ -1,0 +1,8 @@
+service:
+  name: service0NCb1UEmEA
+  identifier: service0NCb1UEmEA
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

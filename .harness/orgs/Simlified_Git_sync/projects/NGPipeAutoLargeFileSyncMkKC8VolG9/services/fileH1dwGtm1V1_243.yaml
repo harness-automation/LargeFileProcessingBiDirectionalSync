@@ -1,0 +1,8 @@
+service:
+  name: serviceDiPbxr4yE2
+  identifier: serviceDiPbxr4yE2
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

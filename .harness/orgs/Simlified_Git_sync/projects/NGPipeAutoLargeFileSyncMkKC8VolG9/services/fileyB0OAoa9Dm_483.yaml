@@ -1,0 +1,8 @@
+service:
+  name: service34Ttwne3QU
+  identifier: service34Ttwne3QU
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

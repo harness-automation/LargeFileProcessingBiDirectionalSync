@@ -1,0 +1,8 @@
+service:
+  name: serviceLdS9872NUv
+  identifier: serviceLdS9872NUv
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

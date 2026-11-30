@@ -1,0 +1,8 @@
+service:
+  name: serviceMwgn0gcloQ
+  identifier: serviceMwgn0gcloQ
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

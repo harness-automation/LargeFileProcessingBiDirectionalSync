@@ -1,0 +1,8 @@
+service:
+  name: servicePr54hkHDet
+  identifier: servicePr54hkHDet
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

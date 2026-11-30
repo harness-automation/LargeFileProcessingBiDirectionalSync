@@ -1,0 +1,8 @@
+service:
+  name: servicelCexo3fzcw
+  identifier: servicelCexo3fzcw
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

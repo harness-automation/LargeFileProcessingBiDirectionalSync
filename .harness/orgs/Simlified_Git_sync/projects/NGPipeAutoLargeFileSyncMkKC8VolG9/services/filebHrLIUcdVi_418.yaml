@@ -1,0 +1,8 @@
+service:
+  name: servicenwvnS2LGLm
+  identifier: servicenwvnS2LGLm
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

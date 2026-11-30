@@ -1,0 +1,8 @@
+service:
+  name: servicebVUTK3D87t
+  identifier: servicebVUTK3D87t
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

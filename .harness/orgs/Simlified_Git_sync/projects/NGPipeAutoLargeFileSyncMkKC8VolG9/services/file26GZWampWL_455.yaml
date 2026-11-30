@@ -1,0 +1,8 @@
+service:
+  name: serviceKtooK2ih8b
+  identifier: serviceKtooK2ih8b
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

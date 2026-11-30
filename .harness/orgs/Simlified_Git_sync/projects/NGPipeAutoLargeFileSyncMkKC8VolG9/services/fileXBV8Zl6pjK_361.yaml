@@ -1,0 +1,8 @@
+service:
+  name: serviceoUP8fvUIas
+  identifier: serviceoUP8fvUIas
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

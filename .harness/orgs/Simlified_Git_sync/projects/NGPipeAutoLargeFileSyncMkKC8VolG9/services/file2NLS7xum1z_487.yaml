@@ -1,0 +1,8 @@
+service:
+  name: servicef4uJSDN6vX
+  identifier: servicef4uJSDN6vX
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

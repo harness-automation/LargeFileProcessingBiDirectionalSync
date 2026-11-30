@@ -1,0 +1,8 @@
+service:
+  name: serviceKPLj32FNpc
+  identifier: serviceKPLj32FNpc
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

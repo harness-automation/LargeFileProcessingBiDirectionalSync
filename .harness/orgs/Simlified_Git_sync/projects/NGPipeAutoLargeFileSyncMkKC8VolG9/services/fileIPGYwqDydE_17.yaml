@@ -1,0 +1,8 @@
+service:
+  name: servicepxdkuWW0OS
+  identifier: servicepxdkuWW0OS
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

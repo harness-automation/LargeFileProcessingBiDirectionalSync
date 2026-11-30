@@ -1,0 +1,8 @@
+service:
+  name: serviceUlaEWri0Kf
+  identifier: serviceUlaEWri0Kf
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

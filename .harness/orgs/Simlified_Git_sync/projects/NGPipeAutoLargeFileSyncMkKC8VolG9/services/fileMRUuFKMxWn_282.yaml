@@ -1,0 +1,8 @@
+service:
+  name: servicend84Mp71ym
+  identifier: servicend84Mp71ym
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

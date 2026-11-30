@@ -1,0 +1,8 @@
+service:
+  name: serviceQERZ4gPER4
+  identifier: serviceQERZ4gPER4
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

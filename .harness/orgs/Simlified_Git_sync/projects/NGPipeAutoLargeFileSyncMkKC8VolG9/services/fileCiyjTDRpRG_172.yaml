@@ -1,0 +1,8 @@
+service:
+  name: serviceuRK3eYFcV5
+  identifier: serviceuRK3eYFcV5
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

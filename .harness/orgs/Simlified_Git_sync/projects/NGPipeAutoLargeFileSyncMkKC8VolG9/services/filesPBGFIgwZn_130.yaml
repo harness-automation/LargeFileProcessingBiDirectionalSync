@@ -1,0 +1,8 @@
+service:
+  name: servicek1GAsKlvld
+  identifier: servicek1GAsKlvld
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

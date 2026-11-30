@@ -1,0 +1,8 @@
+service:
+  name: service5gLCaydOlo
+  identifier: service5gLCaydOlo
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

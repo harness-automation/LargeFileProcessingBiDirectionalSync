@@ -1,0 +1,8 @@
+service:
+  name: serviceiGgzwmp2Eo
+  identifier: serviceiGgzwmp2Eo
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

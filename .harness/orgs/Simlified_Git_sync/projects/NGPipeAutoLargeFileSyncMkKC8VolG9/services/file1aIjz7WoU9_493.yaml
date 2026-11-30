@@ -1,0 +1,8 @@
+service:
+  name: servicezdlhGL4kyG
+  identifier: servicezdlhGL4kyG
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

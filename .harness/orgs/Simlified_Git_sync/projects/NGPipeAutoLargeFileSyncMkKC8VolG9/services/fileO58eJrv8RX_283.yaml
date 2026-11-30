@@ -1,0 +1,8 @@
+service:
+  name: serviceXb4REvGRUu
+  identifier: serviceXb4REvGRUu
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

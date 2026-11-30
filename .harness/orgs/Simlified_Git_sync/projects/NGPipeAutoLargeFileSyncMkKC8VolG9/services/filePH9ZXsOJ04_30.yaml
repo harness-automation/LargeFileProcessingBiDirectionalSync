@@ -1,0 +1,8 @@
+service:
+  name: serviceDP3tvFSsqM
+  identifier: serviceDP3tvFSsqM
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

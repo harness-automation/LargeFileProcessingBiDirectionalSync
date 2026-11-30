@@ -1,0 +1,8 @@
+service:
+  name: servicebKKMau2I6u
+  identifier: servicebKKMau2I6u
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

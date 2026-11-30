@@ -1,0 +1,8 @@
+service:
+  name: serviceRaIMDlYk0G
+  identifier: serviceRaIMDlYk0G
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

@@ -1,0 +1,8 @@
+service:
+  name: serviceP1QPNIKqa1
+  identifier: serviceP1QPNIKqa1
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

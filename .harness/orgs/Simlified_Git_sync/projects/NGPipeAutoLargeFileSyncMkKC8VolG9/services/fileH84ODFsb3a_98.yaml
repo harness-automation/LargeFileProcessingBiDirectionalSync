@@ -1,0 +1,8 @@
+service:
+  name: serviceTkA2S30gKx
+  identifier: serviceTkA2S30gKx
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

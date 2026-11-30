@@ -1,0 +1,8 @@
+service:
+  name: servicefWwsSEM9vi
+  identifier: servicefWwsSEM9vi
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

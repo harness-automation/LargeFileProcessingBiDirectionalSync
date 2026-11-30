@@ -1,0 +1,8 @@
+service:
+  name: serviceKAC3P0fMes
+  identifier: serviceKAC3P0fMes
+  projectIdentifier: NGPipeAutoLargeFileSyncMkKC8VolG9
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes
