@@ -1,0 +1,8 @@
+service:
+  name: serviceOqTE1W80jR
+  identifier: serviceOqTE1W80jR
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

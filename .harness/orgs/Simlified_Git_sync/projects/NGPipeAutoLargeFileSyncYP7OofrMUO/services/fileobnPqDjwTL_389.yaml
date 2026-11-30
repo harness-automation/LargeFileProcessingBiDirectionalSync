@@ -1,0 +1,8 @@
+service:
+  name: servicerWPczus7JN
+  identifier: servicerWPczus7JN
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

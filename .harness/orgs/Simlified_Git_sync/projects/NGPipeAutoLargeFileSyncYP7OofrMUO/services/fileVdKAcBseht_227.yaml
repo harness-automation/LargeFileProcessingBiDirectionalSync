@@ -1,0 +1,8 @@
+service:
+  name: serviceLSleZ4OKBV
+  identifier: serviceLSleZ4OKBV
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

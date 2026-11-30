@@ -1,0 +1,8 @@
+service:
+  name: servicePg7Dep5lpq
+  identifier: servicePg7Dep5lpq
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

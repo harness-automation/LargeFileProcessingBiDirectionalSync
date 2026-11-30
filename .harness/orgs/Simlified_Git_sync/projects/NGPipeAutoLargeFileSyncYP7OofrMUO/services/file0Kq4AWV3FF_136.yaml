@@ -1,0 +1,8 @@
+service:
+  name: serviceBhTXWX873j
+  identifier: serviceBhTXWX873j
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

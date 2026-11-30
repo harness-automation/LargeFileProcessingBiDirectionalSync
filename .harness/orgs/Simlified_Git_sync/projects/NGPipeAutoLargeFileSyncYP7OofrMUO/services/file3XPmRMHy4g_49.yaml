@@ -1,0 +1,8 @@
+service:
+  name: servicecV1ran2iye
+  identifier: servicecV1ran2iye
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

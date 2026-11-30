@@ -1,0 +1,8 @@
+service:
+  name: servicezENV2JHC9f
+  identifier: servicezENV2JHC9f
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

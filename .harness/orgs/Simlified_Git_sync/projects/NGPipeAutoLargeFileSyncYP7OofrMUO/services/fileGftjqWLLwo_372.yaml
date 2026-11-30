@@ -1,0 +1,8 @@
+service:
+  name: serviceVNKFRhCEV5
+  identifier: serviceVNKFRhCEV5
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

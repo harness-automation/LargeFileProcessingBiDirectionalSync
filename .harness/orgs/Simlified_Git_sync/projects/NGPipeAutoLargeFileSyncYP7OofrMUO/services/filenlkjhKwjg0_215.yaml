@@ -1,0 +1,8 @@
+service:
+  name: serviced455GR9Tuf
+  identifier: serviced455GR9Tuf
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

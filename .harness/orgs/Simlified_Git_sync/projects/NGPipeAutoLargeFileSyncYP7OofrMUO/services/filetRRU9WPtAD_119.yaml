@@ -1,0 +1,8 @@
+service:
+  name: servicemcQQiNtffl
+  identifier: servicemcQQiNtffl
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

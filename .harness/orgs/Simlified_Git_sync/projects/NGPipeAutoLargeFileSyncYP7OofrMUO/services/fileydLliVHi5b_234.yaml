@@ -1,0 +1,8 @@
+service:
+  name: serviceEiAmRCMXbg
+  identifier: serviceEiAmRCMXbg
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

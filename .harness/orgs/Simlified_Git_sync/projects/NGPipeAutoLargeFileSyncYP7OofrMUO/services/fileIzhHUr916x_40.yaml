@@ -1,0 +1,8 @@
+service:
+  name: servicedjlMmmel7x
+  identifier: servicedjlMmmel7x
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

@@ -1,0 +1,8 @@
+service:
+  name: serviceZm42HX1BAJ
+  identifier: serviceZm42HX1BAJ
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

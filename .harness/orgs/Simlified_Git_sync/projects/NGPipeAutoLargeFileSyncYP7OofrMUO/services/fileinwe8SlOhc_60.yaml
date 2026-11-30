@@ -1,0 +1,8 @@
+service:
+  name: serviceVM7SWdp1ia
+  identifier: serviceVM7SWdp1ia
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

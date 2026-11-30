@@ -1,0 +1,8 @@
+service:
+  name: serviceFK2XPZs5OB
+  identifier: serviceFK2XPZs5OB
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

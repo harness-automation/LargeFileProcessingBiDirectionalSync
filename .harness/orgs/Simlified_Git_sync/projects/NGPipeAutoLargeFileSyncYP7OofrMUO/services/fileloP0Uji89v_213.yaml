@@ -1,0 +1,8 @@
+service:
+  name: servicesInosnow7M
+  identifier: servicesInosnow7M
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

@@ -1,0 +1,8 @@
+service:
+  name: serviceBUxxFRE1JJ
+  identifier: serviceBUxxFRE1JJ
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

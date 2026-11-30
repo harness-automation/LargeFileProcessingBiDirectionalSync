@@ -1,0 +1,8 @@
+service:
+  name: service32x3CMoVGs
+  identifier: service32x3CMoVGs
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

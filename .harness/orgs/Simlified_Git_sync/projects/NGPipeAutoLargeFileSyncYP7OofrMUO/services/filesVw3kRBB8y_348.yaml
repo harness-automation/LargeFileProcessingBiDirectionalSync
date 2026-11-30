@@ -1,0 +1,8 @@
+service:
+  name: serviceK39ADUXKVu
+  identifier: serviceK39ADUXKVu
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

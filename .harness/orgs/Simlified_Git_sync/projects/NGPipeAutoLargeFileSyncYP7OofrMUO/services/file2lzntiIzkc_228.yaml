@@ -1,0 +1,8 @@
+service:
+  name: serviceItIX87lBen
+  identifier: serviceItIX87lBen
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

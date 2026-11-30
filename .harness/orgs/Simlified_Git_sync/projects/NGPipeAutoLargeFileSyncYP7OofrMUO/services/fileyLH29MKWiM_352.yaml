@@ -1,0 +1,8 @@
+service:
+  name: service2HEzDotv1I
+  identifier: service2HEzDotv1I
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

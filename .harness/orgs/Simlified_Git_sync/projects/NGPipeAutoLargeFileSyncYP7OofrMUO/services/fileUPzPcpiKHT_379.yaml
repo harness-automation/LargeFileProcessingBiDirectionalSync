@@ -1,0 +1,8 @@
+service:
+  name: serviceeD2S80mRaz
+  identifier: serviceeD2S80mRaz
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

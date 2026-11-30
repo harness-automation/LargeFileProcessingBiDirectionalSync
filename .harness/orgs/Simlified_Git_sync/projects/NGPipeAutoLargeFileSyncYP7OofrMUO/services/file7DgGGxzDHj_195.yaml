@@ -1,0 +1,8 @@
+service:
+  name: servicexj26eouisc
+  identifier: servicexj26eouisc
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

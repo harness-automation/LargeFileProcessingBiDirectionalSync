@@ -1,0 +1,8 @@
+service:
+  name: serviceHCk4zkA1Rf
+  identifier: serviceHCk4zkA1Rf
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

@@ -1,0 +1,8 @@
+service:
+  name: serviceOUdow6riGO
+  identifier: serviceOUdow6riGO
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

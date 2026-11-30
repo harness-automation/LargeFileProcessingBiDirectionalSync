@@ -1,0 +1,8 @@
+service:
+  name: serviceuthCbipA4Z
+  identifier: serviceuthCbipA4Z
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes

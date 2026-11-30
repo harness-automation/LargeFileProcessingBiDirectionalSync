@@ -1,0 +1,8 @@
+service:
+  name: servicenmdrEPl70y
+  identifier: servicenmdrEPl70y
+  projectIdentifier: NGPipeAutoLargeFileSyncYP7OofrMUO
+  orgIdentifier: Simlified_Git_sync
+  serviceDefinition:
+    spec: {}
+    type: Kubernetes
